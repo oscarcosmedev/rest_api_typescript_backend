@@ -53,11 +53,8 @@ El servidor se ejecutará en `http://localhost:4000`
 ## 🧪 Testing
 
 ```bash
-# Ejecutar todos los tests
+# Ejecutar todos los tests (y limpiar DB antes vía pretest)
 npm test
-
-# Modo watch (desarrollo)
-npm run test:watch
 
 # Generar reporte de cobertura
 npm run test:coverage
